@@ -7,10 +7,11 @@ export default function About() {
         </h2>
         <div className="text-slate-600 text-lg leading-relaxed space-y-4">
           <p>
-            I am a recent Bachelor of Science in Computer Science graduate
-            (Second Class Honours, Upper Division) from Meru University of
-            Science and Technology. My expertise spans system administration,
-            network troubleshooting, and full-stack web development.
+            Bachelor of Science in Computer Science graduate (Second Class
+            Honours, Upper Division) from Meru University of Science and
+            Technology, and a dedicated <strong>IT Support Specialist</strong>.
+            My expertise spans system administration, network troubleshooting,
+            and full-stack web development.
           </p>
           <p>
             During my industrial attachments at the Makueni County ICT
